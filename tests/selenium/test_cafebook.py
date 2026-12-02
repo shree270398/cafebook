@@ -52,7 +52,7 @@ time.sleep(3)
 print("Step 4: Locating date picker element and setting date to 2026-11-22...")
 date_picker = driver.find_element(By.XPATH, "//input[@type='date']")
 date_picker.clear()
-date_picker.send_keys("2026-11-22")
+date_picker.send_keys("20-12-2026")
 time.sleep(1)
 
 # Select number of guests from dropdown
