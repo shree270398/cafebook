@@ -77,7 +77,7 @@ print("Landed on Reserve Table page!", flush=True)
 print("Step 4: Locating date picker element and setting date to 2026-11-22...", flush=True)
 date_picker = wait.until(EC.visibility_of_element_located((By.XPATH, "//input[@type='date']")))
 date_picker.clear()
-date_picker.send_keys("2026-11-22")
+date_picker.send_keys("20-12-2026")
 time.sleep(1)
 
 # Select number of guests from dropdown (2 guests)
